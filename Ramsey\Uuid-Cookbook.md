@@ -11,6 +11,9 @@ $uuidFactory->setTimeGenerator(new \Ramsey\Uuid\Generator\DefaultTimeGenerator(
     new \MyVendor\Uuid\TimeConverter(),
     new \MyVendor\Uuid\TimeProvider()
 ));
+\Ramsey\Uuid\Uuid::setFactory($uuidFactory);
+
+$uuid = \Ramsey\Uuid\Uuid::uuid1();
 ```
 
 ### Use the PECL UUID PHP extension  to generate time-based UUIDs
