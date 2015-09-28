@@ -82,7 +82,7 @@ class MyRandomGenerator implements \Ramsey\Uuid\Generator\RandomGeneratorInterfa
 }
 ```
 
-Now that you have a generate, you may inject it into `ramsey/uuid`, like this:
+Now that you have a generator, you may inject it into `ramsey/uuid`, like this:
 
 ``` php
 $uuidFactory = new \Ramsey\Uuid\UuidFactory();
