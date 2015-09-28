@@ -20,7 +20,7 @@ Now, `$uuid` contains a `Ramsey\Uuid\Uuid` object representing a version 4 UUID 
 
 ### Use `ircmaxell/random-lib` to generate version 4 (random) UUIDs
 
-The `ramsey/uuid` has built-in support to use `[ircmaxell/random-lib](https://packagist.org/packages/ircmaxell/random-lib)` for generating random bytes for version 4 UUIDs through the use of the `Generator\RandomLibAdapter` class.
+The `ramsey/uuid` has built-in support to use [`ircmaxell/random-lib`](https://packagist.org/packages/ircmaxell/random-lib) for generating random bytes for version 4 UUIDs through the use of the `Generator\RandomLibAdapter` class.
 
 ``` php
 $uuidFactory = new \Ramsey\Uuid\UuidFactory();
