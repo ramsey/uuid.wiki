@@ -43,7 +43,7 @@ This fallback behavior may be overridden by explicitly setting the random genera
 
 ``` php
 $uuidFactory = new \Ramsey\Uuid\UuidFactory();
-$uuidFactory->setRandomGenerator(new \Ramsey\Uuid\Generator\ SodiumRandomGenerator());
+$uuidFactory->setRandomGenerator(new \Ramsey\Uuid\Generator\SodiumRandomGenerator());
 \Ramsey\Uuid\Uuid::setFactory($uuidFactory);
 
 $uuid = \Ramsey\Uuid\Uuid::uuid4();
