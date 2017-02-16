@@ -1,6 +1,6 @@
 ## Overriding the default time UUID generator
 
-When generating time-based (version 1) UUIDs, ramsey/uuid will default to the `Generator\DefaultTimeGenerator` time generator. In a best-case scenario for the environment, this defaults to use the `Provider\SystemNodeProvider`, `Converter\Time\PhpTimeConverter`, and `Provider\Time\SystemTimeProvider` to generate a time-based UUID. However, any of these may be replaced to generate a time-based UUID according to your needs.
+When generating time-based (version 1) UUIDs, ramsey/uuid will default to the `Generator\DefaultTimeGenerator` time generator. In a best-case scenario for the environment, this defaults to use the `Provider\Node\SystemNodeProvider`, `Converter\Time\PhpTimeConverter`, and `Provider\Time\SystemTimeProvider` to generate a time-based UUID. However, any of these may be replaced to generate a time-based UUID according to your needs.
 
 For example:
 
