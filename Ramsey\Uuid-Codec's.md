@@ -1,11 +1,11 @@
-##What are Codecs?
+## What are Codecs?
 
 Codec's are used to encode and decode UUIDs into and from a certain format. Ramesy\Uuid uses them to create the string representation of the UUID aswell as the binary one.
 There is a presentation that shows some of the ways to use alternate codecs. Starting at slide 46, you can see examples using different codecs. [benramesy.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
 
 The default codec is `StringCodec`. If you create a `FeatureSet` passing true to the `useGuids` parameter it will use `GuidStringCodec`.
 
-##Change the Codec
+## Change the Codec
 
 You can use a different codec by creating a factory and setting a new Codec.
 For example: (StringCodec is the default, to use it you don't need this! Its just meant to be an example.)
@@ -29,11 +29,11 @@ However, if you'd like to replace the default factory so that calling `Uuid::uui
     $uuid = Uuid::uuid1();
 
 
-##Create your own codecs
+## Create your own codecs
 
 You can create your own codec, just implement the [Codec/CodecInterface](https://github.com/ramsey/uuid/blob/master/src/Codec/CodecInterface.php) or extend one of the included codecs.
 
-##Store UUID in an optimized way for InnoDB (OrderedTimeCodec)
+## Store UUID in an optimized way for InnoDB (OrderedTimeCodec)
 
 From Karthik Appigatla on the [Percona blog "Store UUID in an optimized way"](https://www.percona.com/blog/2014/12/19/store-uuid-optimized-way/):
 
