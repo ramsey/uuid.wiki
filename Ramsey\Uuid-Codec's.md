@@ -1,7 +1,7 @@
 ## What are Codecs?
 
-Codec's are used to encode and decode UUIDs into and from a certain format. Ramesy\Uuid uses them to create the string representation of the UUID aswell as the binary one.
-There is a presentation that shows some of the ways to use alternate codecs. Starting at slide 46, you can see examples using different codecs. [benramesy.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
+Codec's are used to encode and decode UUIDs into and from a certain format. Ramsey\Uuid uses them to create the string representation of the UUID aswell as the binary one.
+There is a presentation that shows some of the ways to use alternate codecs. Starting at slide 46, you can see examples using different codecs. [benramsey.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
 
 The default codec is `StringCodec`. If you create a `FeatureSet` passing true to the `useGuids` parameter it will use `GuidStringCodec`.
 
@@ -68,4 +68,4 @@ Get the _human_ readable UUID:
     $orderedTimeUuid->toString
     (string) $orderedTimeUuid
 
-There is some more information in the UUID Talk of Ben Ramesy. The OrderedTimeCodec starts at slide 61. [benramesy.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
+There is some more information in the UUID Talk of Ben Ramsey. The OrderedTimeCodec starts at slide 61. [benramsey.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
