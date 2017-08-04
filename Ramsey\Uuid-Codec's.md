@@ -44,7 +44,7 @@ From Karthik Appigatla on the [Percona blog "Store UUID in an optimized way"](ht
 
 He goes on to "explain how to store UUID in an efficient way by re-arranging timestamp part of UUID."
 
-Ramsey/Uuid allows to do this by using the codec `OrderedTimeCodec`.
+Ramsey\Uuid allows to do this by using the codec `OrderedTimeCodec`.
 You can use the codec as show above. For example:
 
     namespace Ramsey\Uuid;
