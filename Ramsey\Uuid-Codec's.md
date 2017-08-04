@@ -31,7 +31,7 @@ However, if you'd like to replace the default factory so that calling `Uuid::uui
 
 ## Create your own codecs
 
-You can create your own codec, just implement the [Codec/CodecInterface](https://github.com/ramsey/uuid/blob/master/src/Codec/CodecInterface.php) or extend one of the included codecs.
+You can create your own codec, just implement the [Codec\CodecInterface](https://github.com/ramsey/uuid/blob/master/src/Codec/CodecInterface.php) or extend one of the included codecs.
 
 ## Store UUID in an optimized way for InnoDB (OrderedTimeCodec)
 
