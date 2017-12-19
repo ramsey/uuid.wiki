@@ -65,7 +65,7 @@ Getting the optimized UUID:
 
 Get the _human_ readable UUID:
 
-    $orderedTimeUuid->toString
+    $orderedTimeUuid->toString()
     (string) $orderedTimeUuid
 
 There is some more information in the UUID Talk of Ben Ramsey. The OrderedTimeCodec starts at slide 61. [benramsey.com: UUID Talk](https://benramsey.com/talks/2016/11/tnphp-uuid/)
